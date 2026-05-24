@@ -1,0 +1,12 @@
+# glob,indent_style,indent_size,max_line_length
+py,space,4,88
+go,tab,4,
+rs,space,4,100
+js,space,2,100
+ts,space,2,100
+yml,space,2,
+json,space,2,
+md,space,2,
+sh,space,2,100
+csv,space,2,
+Makefile,tab,4,
